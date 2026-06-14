@@ -1,0 +1,17 @@
+ @mixin display() {
+    display: inline-block;
+ }
+
+ @mixin position() {
+    position: relative;
+ }
+
+ @mixin position2() {
+    position: absolute;
+    top: 32px;
+	 left: 41px;
+ }
+
+ @mixin display2() {
+    display: flex;
+ }

@@ -1,0 +1,239 @@
+@use 'reset';
+@use 'variables' as *;
+@use 'mixins' as *;
+
+body {
+    background-color: $primary-color;
+    @include display();
+    width: 1169px;
+}
+
+.main {
+    @include display();
+    font-weight: $font-weight;
+    font-size: 11px;
+    padding-left: 140px;
+    margin-top: 21px;
+    font-family: $font-family;
+}
+
+.main2 {
+    @include display();
+    font-weight: $font-weight;
+    font-size: 11px;
+    padding-left: 35px;
+    margin-top: 21px;
+    font-family: $font-family;
+}
+
+.qali-img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin-left: 40px;
+    @include position();
+    top: 10px;
+}
+
+.cont-1 {
+	width: 1220px;
+	margin: 50px 138px;
+}
+
+.cont-1 > .satauri {
+	font-size: 24px;
+	font-weight: 700;
+	color: $fifth-color;
+	margin-bottom: 27px;
+	font-family: $font-family;
+}
+
+.card {
+	width: 362px;
+	height: 357px;
+	background-color: $secondary-color;
+	border-radius: $border-radius1;
+	@include display();
+	margin-right: 40px;
+	@include position();
+}
+
+.card > h6 {
+	position: absolute;
+	top: 32px;
+	left: 41px;
+	font-size: 20px;
+	font-weight: 700;
+	font-family: $font-family;
+	color: $secondary-color;
+}
+
+.card > img {
+	width: 362px;
+	height: 186px;
+	border-top-left-radius: $border-radius1;
+    border-top-right-radius: $border-radius1;
+}
+
+.texts {
+	padding-top: 68px;
+	padding-left: 37px;
+	color: rgba(138, 135, 135, 1);
+	font-family: $font-family;
+	font-size: 10px;
+	font-weight: 700;
+}
+
+.texts > p {
+	margin-bottom: 14px;
+}
+
+.texts img {
+	width: 16px;
+	height: 16px;
+	margin-right: 16px;
+}
+
+.happening {
+    font-size: 24px;
+	font-weight: 700;
+	color: $fifth-color;
+	margin-bottom: 57px;
+	font-family: $font-family;
+    padding-left: 140px;
+}
+
+.happening-img {
+    width: 758px;
+    height: 430px;
+    border-radius: $border-radius;
+    @include display();
+    @include position();
+    left: $left;
+}
+
+.happening-img2 {
+    width: 758px;
+    height: 430px;
+    border-radius: $border-radius;
+    @include display();
+    @include position();
+    left: $left;
+    margin-top: 42px;
+
+
+}
+
+.happeningG-img {
+    width: 362px;
+    height: 212px;
+    border-radius: $border-radius;
+    @include display();
+    @include position();
+    left: $left;
+    bottom: 218px;
+    margin-left: 45px;
+}
+
+.happeningGG-img {
+    width: 362px;
+    height: 212px;
+    border-radius: $border-radius;
+    @include display();
+    @include position();
+    left: $left;
+    bottom: 350px;
+    margin-left: 45px;
+}
+
+.warwera {
+    font-size: 24px;
+	font-weight: 700;
+	color: $secondary-color;
+	font-family: $font-family;
+    @include position();
+    bottom: 250px;
+    left: 400px;
+}
+
+.happeningGGG-img {
+    width: 362px;
+    height: 212px;
+    border-radius: $border-radius;
+    @include display();
+    @include position();
+    left: 945px;
+    bottom: 217px;
+}
+
+.footer {
+    background-color: $fourth-color;
+    width: 1600px;
+    height: 200px;
+}
+
+.card2 {
+    width: 1600px;
+    background-color: $fourth-color;
+    @include display2();
+    flex-direction: row;
+    box-sizing: border-box;
+    padding: 48px 0;
+}
+
+.texts2 {
+    padding-top: 0;
+    padding-left: 137px;
+    color: $third-color;
+    font-family: $font-family;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.texts2 > p {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.texts3 {
+    padding-left: 50px;
+    color: $third-color;
+    font-family: $font-family;
+    font-size: 10px;
+    font-weight: 700;
+    position: static; 
+}
+
+.texts3 > p {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.texts4 {
+    padding-left: 50px;
+    color: $secondary-color;
+    font-family: $font-family;
+    font-size: 10px;
+    font-weight: 700;
+    position: static; 
+    padding-left: 112px;
+}
+
+.texts4 > p {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.footer-logo {
+    @include display2();
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin-left: 416px;
+}
+
+.footer-logo img {
+    width: 42px;
+    height: 42px;
+}
+
